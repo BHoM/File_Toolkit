@@ -33,6 +33,8 @@ namespace BH.oM.Adapters.File
         JSON,
         BSON,
         XML,
+        TXT,
+        CSV,
         byteArray
     }
 }
